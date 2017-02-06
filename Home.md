@@ -1,4 +1,4 @@
-# Advanced morpheme analyser
+# Advanced morpheme analyzer
 
 ## 문장 처리 절차
 1. 문장을 띄어쓰기 단위로 쪼갠다.
